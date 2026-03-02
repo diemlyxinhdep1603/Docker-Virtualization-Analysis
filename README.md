@@ -111,18 +111,6 @@ The system includes **two AWS EC2 servers**:
 - Optimize CI/CD pipeline
 - Add GitHub Actions alternative
 
----
-
-## 👩‍💻 Team Members
-
-- Huỳnh Ngọc Diễm Ly
-- Nguyễn Thanh Tín
-- Võ Tiểu Bảo
-- Nguyễn Ngô Thế Anh
-
-Instructor: Ths. Lương Minh Huấn  
-Sai Gon University – Faculty of Information Technology  
-October 2024
 
 ---
 
